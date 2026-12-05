@@ -1,7 +1,7 @@
 /* =====================================================================
    global.css — Plataforma de cursos de tecnologia
-   Direção visual: "caderno de engenharia" — fundo papel com grade sutil,
-   tinta azul-petróleo, destaque âmbar, detalhes em fonte mono.
+   Direção visual: "caderno de engenharia" — fundo com grade sutil, detalhes em
+   fonte mono. Paleta: identidade visual do site do Geração Tech (azul-marinho e azul).
    Contraste confortável (nada de preto puro sobre branco puro).
 
    Fontes (adicione no <head>):
@@ -15,29 +15,29 @@
 :root,
 :root[data-theme='light'] {
   /* superfícies */
-  --bg: #f3f1ec;
-  --bg-soft: #faf9f6;
-  --bg-muted: #e9e6df;
-  --surface: #fdfcfa;
-  --surface-2: #f6f4ef;
+  --bg: #f4f8ff;
+  --bg-soft: #fafcff;
+  --bg-muted: #e8effb;
+  --surface: #ffffff;
+  --surface-2: #f4f8ff;
 
   /* texto */
-  --text: #2c3440;
-  --text-muted: #4f5966;
-  --text-soft: #646d78;
+  --text: #0f1b4d;
+  --text-muted: #3f4b7a;
+  --text-soft: #5b6690;
 
   /* linhas */
-  --border: #e2ded5;
-  --border-strong: #d2cdc2;
-  --grid-line: rgba(44, 52, 64, 0.045);
+  --border: #e1e8f6;
+  --border-strong: #c9d6ee;
+  --grid-line: rgba(11, 25, 114, 0.04);
 
-  /* marca */
-  --primary: #134771;            /* azul-petróleo */
-  --primary-hover: #295b89;
-  --primary-soft: #dcebec;
-  --primary-ink: #fdfcfa;
-  --highlight: #4E8BB8;          /* âmbar */
-  --highlight-soft: #f5e6d1;
+  /* marca (identidade visual do site do Geração Tech) */
+  --primary: #0b1972;            /* azul-marinho GT */
+  --primary-hover: #0a63c9;
+  --primary-soft: #dce8ff;
+  --primary-ink: #ffffff;
+  --highlight: #0a63c9;          /* azul GT */
+  --highlight-soft: #dff1ee;
 
   /* estados */
   --success: #4c8c66;
@@ -80,27 +80,23 @@
    1b. TOKENS — tema escuro (opcional: data-theme="dark")
    --------------------------------------------------------------------- */
 :root[data-theme='dark'] {
-  --bg: #1c2127;
-  --bg-soft: #21272e;
-  --bg-muted: #2a313a;
-  --surface: #232a32;
-  --surface-2: #282f38;
-
-  --text: #dfe3e6;
-  --text-muted: #c3cad2;
-  --text-soft: #a9b2bc;
-
-  --border: #323a44;
-  --border-strong: #3d4651;
-  --grid-line: rgba(223, 227, 230, 0.035);
-
-  --primary: #5799c9;
-  --primary-hover: #62aade;
-  --primary-soft: #2a4148;
-  --primary-ink: #172126;
-  --highlight: #295b89;
-  --highlight-soft: #43382b;
-
+  --bg: #0a1233;
+  --bg-soft: #0e1842;
+  --bg-muted: #142159;
+  --surface: #101b4a;
+  --surface-2: #142159;
+  --text: #eaf1ff;
+  --text-muted: #c4d3f5;
+  --text-soft: #9fb3e6;
+  --border: #22306b;
+  --border-strong: #2e3f85;
+  --grid-line: rgba(234, 241, 255, 0.035);
+  --primary: #6cc5b9;            /* verde-água suavizado, para não pesar no escuro */
+  --primary-hover: #86d3c9;
+  --primary-soft: #17335f;
+  --primary-ink: #0a1233;
+  --highlight: #4b88d6;
+  --highlight-soft: #163457;
   --success: #7fbc95;
   --success-soft: #2b3d33;
   --danger: #db8d86;
@@ -110,6 +106,50 @@
 
   --shadow-pop: 4px 4px 0 var(--primary-soft);
   color-scheme: dark;
+}
+
+/* ---------------------------------------------------------------------
+   1c. TELA DE LOGIN — mantém a paleta original do Atlas (não segue a do site do GT)
+   --------------------------------------------------------------------- */
+:root:has(.login-screen),
+:root[data-theme='light']:has(.login-screen) {
+  --bg: #f3f1ec;
+  --bg-soft: #faf9f6;
+  --bg-muted: #e9e6df;
+  --surface: #fdfcfa;
+  --surface-2: #f6f4ef;
+  --text: #2c3440;
+  --text-muted: #4f5966;
+  --text-soft: #646d78;
+  --border: #e2ded5;
+  --border-strong: #d2cdc2;
+  --grid-line: rgba(44, 52, 64, 0.045);
+  --primary: #134771;
+  --primary-hover: #295b89;
+  --primary-soft: #dcebec;
+  --primary-ink: #fdfcfa;
+  --highlight: #4e8bb8;
+  --highlight-soft: #f5e6d1;
+}
+
+:root[data-theme='dark']:has(.login-screen) {
+  --bg: #1c2127;
+  --bg-soft: #21272e;
+  --bg-muted: #2a313a;
+  --surface: #232a32;
+  --surface-2: #282f38;
+  --text: #dfe3e6;
+  --text-muted: #c3cad2;
+  --text-soft: #a9b2bc;
+  --border: #323a44;
+  --border-strong: #3d4651;
+  --grid-line: rgba(223, 227, 230, 0.035);
+  --primary: #5799c9;
+  --primary-hover: #62aade;
+  --primary-soft: #2a4148;
+  --primary-ink: #172126;
+  --highlight: #295b89;
+  --highlight-soft: #43382b;
 }
 
 /* ---------------------------------------------------------------------

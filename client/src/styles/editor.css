@@ -5,11 +5,11 @@
 }
 
 .code-studio {
-  --cs-bg: #fdfcfa;
-  --cs-panel: #f6f4ef;
-  --cs-border: #e2ded5;
-  --cs-text: #2c3440;
-  --cs-muted: #646d78;
+  --cs-bg: #ffffff;
+  --cs-panel: #f4f8ff;
+  --cs-border: #e1e8f6;
+  --cs-text: #0f1b4d;
+  --cs-muted: #5b6690;
   --cs-accent: var(--primary);
   --cs-accent-2: var(--highlight);
   display: grid;
@@ -18,11 +18,11 @@
 }
 
 .code-studio[data-mode='dark'] {
-  --cs-bg: #1c2127;
-  --cs-panel: #232a32;
-  --cs-border: #323a44;
-  --cs-text: #dfe3e6;
-  --cs-muted: #a9b2bc;
+  --cs-bg: #0a1233;
+  --cs-panel: #101b4a;
+  --cs-border: #22306b;
+  --cs-text: #eaf1ff;
+  --cs-muted: #9fb3e6;
 }
 
 .code-studio[data-palette='rose'] {

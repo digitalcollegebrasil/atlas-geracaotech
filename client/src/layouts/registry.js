@@ -5,14 +5,14 @@ export const LAYOUTS = [
   {
     id: 'caderno',
     name: 'Caderno',
-    description: 'Papel quadriculado e tinta azul-petróleo. É o visual original da plataforma.',
-    swatch: { bg: '#f3f1ec', ink: '#2c3440', accent: '#134771' }
+    description: 'Fundo quadriculado e tinta azul-marinho. É o visual original da plataforma.',
+    swatch: { bg: '#f4f8ff', ink: '#0f1b4d', accent: '#0b1972' }
   },
   {
     id: 'classico',
     name: 'Clássico',
     description: 'Cabeçalho colorido, abas arredondadas e cartões com faixa lateral. Parecido com os cursos do Moodle.',
-    swatch: { bg: '#ffffff', ink: '#0f2a4a', accent: '#134771' }
+    swatch: { bg: '#ffffff', ink: '#0f1b4d', accent: '#0a63c9' }
   },
   {
     id: 'terminal',
@@ -46,9 +46,12 @@ export const DENSITY_OPTIONS = [
   { id: 'compacto', label: 'Compacto' }
 ];
 
+// Cores padrão antigas (azul-petróleo). Cursos que ainda as usam passam a seguir a paleta do tema (claro/escuro).
+const CORES_PADRAO_ANTIGAS = { primary: '#134771', accent: '#4e8bb8' };
+
 export const DEFAULT_THEME = {
-  primary: '#134771',
-  accent: '#4E8BB8',
+  primary: '#0b1972',
+  accent: '#0a63c9',
   font: 'grotesk',
   radius: 'suave',
   density: 'confortavel',
@@ -81,13 +84,23 @@ export function courseThemeStyle(course = {}) {
   const font = FONT_OPTIONS.find((item) => item.id === theme.font) || FONT_OPTIONS[0];
   const radius = RADIUS_OPTIONS.find((item) => item.id === theme.radius) || RADIUS_OPTIONS[1];
 
+  // Cor padrão (nova ou antiga) não é sobrescrita: assim o curso usa a paleta do tema claro/escuro.
+  // Só cores escolhidas pelo professor viram variáveis do curso.
+  const ehPadrao = (cor, padrao, antiga) => [padrao, antiga].some((c) => String(cor || '').toLowerCase() === c.toLowerCase());
+  const primariaPersonalizada = !ehPadrao(theme.primary, DEFAULT_THEME.primary, CORES_PADRAO_ANTIGAS.primary);
+  const destaquePersonalizado = !ehPadrao(theme.accent, DEFAULT_THEME.accent, CORES_PADRAO_ANTIGAS.accent);
+
   return {
-    '--primary': theme.primary,
-    '--primary-soft': `color-mix(in srgb, ${theme.primary} 14%, transparent)`,
-    '--primary-ink': isDarkColor(theme.primary) ? '#ffffff' : '#111111',
-    '--highlight': theme.accent,
-    '--highlight-soft': `color-mix(in srgb, ${theme.accent} 20%, transparent)`,
-    '--accent': theme.primary,
+    ...(primariaPersonalizada && {
+      '--primary': theme.primary,
+      '--primary-soft': `color-mix(in srgb, ${theme.primary} 14%, transparent)`,
+      '--primary-ink': isDarkColor(theme.primary) ? '#ffffff' : '#111111',
+      '--accent': theme.primary
+    }),
+    ...(destaquePersonalizado && {
+      '--highlight': theme.accent,
+      '--highlight-soft': `color-mix(in srgb, ${theme.accent} 20%, transparent)`
+    }),
     '--font-display': font.stack,
     '--font-body': font.stack,
     '--radius-xs': '6px',

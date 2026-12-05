@@ -11,8 +11,8 @@ export const FORMATOS_TUTOR = {
 export const APARENCIA_TUTOR_PADRAO = {
   nome: 'Atlas',
   mascote: null,
-  corFundo: '#eef6fb',
-  corDestaque: '#2a6f97',
+  corFundo: '#eaf1ff',
+  corDestaque: '#0a63c9',
   fonte: 'sistema',
   formato: 'arredondado',
 };
