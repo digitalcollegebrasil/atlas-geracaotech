@@ -49,12 +49,12 @@ export function gerarCronogramaHtml({ titulo, subtitulo, aulas }) {
 <title>${escapar(titulo)}</title>
 <style>
   body { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1d2530; margin: 2rem auto; max-width: 960px; padding: 0 1rem; }
-  header { border-bottom: 2px solid #134771; margin-bottom: 1.5rem; padding-bottom: 0.75rem; }
-  h1 { margin: 0 0 0.25rem; font-size: 1.5rem; color: #134771; }
+  header { border-bottom: 2px solid #0b1972; margin-bottom: 1.5rem; padding-bottom: 0.75rem; }
+  h1 { margin: 0 0 0.25rem; font-size: 1.5rem; color: #0b1972; }
   header p { margin: 0; color: #5a6470; }
-  h2 { font-size: 1.05rem; margin: 1.5rem 0 0.5rem; color: #134771; }
+  h2 { font-size: 1.05rem; margin: 1.5rem 0 0.5rem; color: #0b1972; }
   table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
-  th, td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid #e2ded5; vertical-align: top; }
+  th, td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid #e1e8f6; vertical-align: top; }
   th { background: #eef3f7; font-weight: 600; }
   tr.cancelada td { color: #8a4b45; text-decoration: line-through; }
   @media print { body { margin: 0; } section { break-inside: avoid; } }

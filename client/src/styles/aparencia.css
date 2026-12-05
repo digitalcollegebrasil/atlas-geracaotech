@@ -105,17 +105,17 @@
 .tutor-ia-balao-resposta .tutor-ia-mascote { width: 56px; margin-top: 0.25rem; }
 /* Resposta do Atlas: azul claro suave, texto legível e sem contraste pesado */
 .tutor-ia {
-  --tutor-bolha: #eef6fb;
-  --tutor-bolha-borda: #d5e7f3;
-  --tutor-bolha-texto: #2b3a4a;
-  --tutor-destaque: #2a6f97;
+  --tutor-bolha: #eaf1ff;
+  --tutor-bolha-borda: #d3e0f7;
+  --tutor-bolha-texto: #0f1b4d;
+  --tutor-destaque: #0a63c9;
 }
 [data-theme="dark"] .tutor-ia-convite { background: linear-gradient(135deg, var(--surface), var(--primary-soft)); }
 [data-theme="dark"] .tutor-ia {
-  --tutor-bolha: #1f3140;
-  --tutor-bolha-borda: #2c4456;
-  --tutor-bolha-texto: #e3edf5;
-  --tutor-destaque: #8cc4e6;
+  --tutor-bolha: #142159;
+  --tutor-bolha-borda: #22306b;
+  --tutor-bolha-texto: #eaf1ff;
+  --tutor-destaque: #8db4f2;
 }
 .tutor-ia-resposta {
   flex: 1; min-width: 0; padding: 0.9rem 1.1rem; font-size: 0.97rem; line-height: 1.7;

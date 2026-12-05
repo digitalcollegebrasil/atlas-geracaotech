@@ -866,11 +866,11 @@ textarea:disabled {
   outline: 1px dashed transparent;
 }
 .cert-field:hover {
-  outline-color: rgba(0, 91, 178, 0.5);
+  outline-color: rgba(10, 99, 201, 0.5);
 }
 .cert-field.is-selected {
-  outline: 2px solid #005bb2;
-  background: rgba(0, 91, 178, 0.06);
+  outline: 2px solid #0a63c9;
+  background: rgba(10, 99, 201, 0.06);
 }
 .cert-handle {
   position: absolute;
@@ -878,7 +878,7 @@ textarea:disabled {
   bottom: -6px;
   width: 12px;
   height: 12px;
-  background: #005bb2;
+  background: #0a63c9;
   border-radius: 2px;
   cursor: nwse-resize;
 }
@@ -905,8 +905,8 @@ textarea:disabled {
   align-items: end;
 }
 .cert-panel-row .ghost-button.is-active {
-  border-color: #005bb2;
-  color: #005bb2;
+  border-color: #0a63c9;
+  color: var(--highlight);
 }
 .cert-field-label {
   display: grid;
@@ -982,7 +982,7 @@ textarea:disabled {
   font: inherit;
 }
 .cert-side-tab.is-active {
-  background: #005bb2;
+  background: #0a63c9;
   color: #fff;
 }
 .cert-error {
@@ -1518,8 +1518,8 @@ textarea:disabled {
   font-weight: 700;
   padding: 3px 8px;
   border-radius: 999px;
-  background: rgba(0, 91, 178, 0.12);
-  color: #005bb2;
+  background: rgba(10, 99, 201, 0.12);
+  color: var(--highlight);
 }
 .cert-viewer {
   display: grid;
@@ -1649,8 +1649,8 @@ textarea:disabled {
   color: #1f7a4d;
 }
 .apt-badge.is-participacao {
-  background: rgba(0, 91, 178, 0.12);
-  color: #005bb2;
+  background: rgba(10, 99, 201, 0.12);
+  color: var(--highlight);
 }
 .apt-badge.is-no {
   background: rgba(180, 35, 24, 0.1);

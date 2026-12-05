@@ -7,8 +7,8 @@ const FORMATOS = ['quadrado', 'arredondado', 'pilula'];
 const PADRAO = {
   nome: 'Atlas',
   mascoteCaminho: null, // null = gif padrão do Atlas
-  corFundo: '#eef6fb',
-  corDestaque: '#2a6f97',
+  corFundo: '#eaf1ff',
+  corDestaque: '#0a63c9',
   fonte: 'sistema',
   formato: 'arredondado',
 };

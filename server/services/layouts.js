@@ -11,8 +11,8 @@ const DENSITIES = ['confortavel', 'compacto'];
 const DEFAULT_LAYOUT = 'caderno';
 
 const DEFAULT_THEME = {
-  primary: '#134771',
-  accent: '#4E8BB8',
+  primary: '#0b1972',
+  accent: '#0a63c9',
   font: 'grotesk',
   radius: 'suave',
   density: 'confortavel',

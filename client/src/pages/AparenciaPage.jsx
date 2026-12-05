@@ -90,7 +90,7 @@ export default function AparenciaPage() {
                   <span>Cor principal</span>
                   <input
                     type="color"
-                    value={rascunho.corPrimaria || '#134771'}
+                    value={rascunho.corPrimaria || '#0b1972'}
                     onChange={(e) => mudar('corPrimaria', e.target.value)}
                   />
                 </label>
@@ -98,7 +98,7 @@ export default function AparenciaPage() {
                   <span>Cor de destaque</span>
                   <input
                     type="color"
-                    value={rascunho.corDestaque || '#4e8bb8'}
+                    value={rascunho.corDestaque || '#0a63c9'}
                     onChange={(e) => mudar('corDestaque', e.target.value)}
                   />
                 </label>

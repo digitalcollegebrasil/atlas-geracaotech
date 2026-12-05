@@ -1275,7 +1275,7 @@
   display: inline-block;
   padding: 0.25rem 0.75rem;
   border-radius: 999px;
-  background: var(--primary, #134771);
+  background: var(--primary, #0b1972);
   color: var(--primary-ink, #ffffff);
   font-family: var(--font-mono);
   font-size: 0.72rem;
