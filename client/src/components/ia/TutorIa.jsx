@@ -92,8 +92,6 @@ export default function TutorIa({ lesson }) {
     if (aberto) fimRef.current?.scrollIntoView?.({ behavior: 'smooth', block: 'nearest' });
   }, [conversa, enviando, aberto]);
 
-  if (!disponivel) return null;
-
   async function enviar(evento) {
     evento.preventDefault();
     if (!pergunta.trim() || enviando) return;
@@ -153,6 +151,9 @@ export default function TutorIa({ lesson }) {
       </div>
     );
   }
+
+  // Só depois de todos os hooks: um return antes deles quebra a ordem dos hooks (erro #310).
+  if (!disponivel) return null;
 
   return (
     <div className="tutor-ia is-open" style={estilo}>
